@@ -1,0 +1,36 @@
+MAKE THIS A GITHUB REPOSITORY
+
+A ZIP file cannot itself become an unpacked GitHub repository. Follow these steps:
+
+1. Download this ZIP and extract it on your computer.
+2. On GitHub, create a NEW repository named LifeLink (or another name you choose).
+3. Open the extracted folder. Select ALL its contents, including the folders named
+   .streamlit, database, services, and tests.
+4. Drag those selected contents into the GitHub repository's "Add file -> Upload files"
+   page. Do not drag the outer extracted folder as a single file, and do not upload
+   the ZIP itself.
+5. Commit the upload.
+6. In Streamlit Community Cloud, deploy that repository and set Main file path to app.py.
+
+THE REPOSITORY ROOT MUST LOOK LIKE THIS:
+
+app.py
+requirements.txt
+README.md
+.gitignore
+.streamlit/config.toml
+database/__init__.py
+database/db.py
+services/__init__.py
+services/chatbot.py
+services/i18n.py
+tests/__init__.py
+
+IMPORTANT:
+- Do not create database/database or services/services.
+- app.py and requirements.txt must be at the repository root.
+- Keep the database and services folders as folders, not loose files.
+- No AI API key or AI secret is required; the chatbot uses predefined questions.
+- Do not upload a local .db file or secrets.toml file.
+- If you are replacing an existing repository, back it up first and avoid deleting
+  unrelated files or user data.
